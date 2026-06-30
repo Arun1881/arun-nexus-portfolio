@@ -43,8 +43,8 @@ export default function Navbar() {
 
           {/* Resume Button */}
           <a
-            href="/resume.pdf"
-            download
+            href="/Arun_M_Resume.pdf"
+            download="Arun_M_Resume.pdf"
             className="hidden md:flex items-center gap-2 rounded-xl border border-cyan-500/30 bg-cyan-500/10 px-5 py-3 text-cyan-300 hover:bg-cyan-500/20 transition-all duration-300"
           >
             Download Resume
